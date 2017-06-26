@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/extensions/removeoggcover.html.
+This page has moved to https://gpodder.github.io/docs/extensions/removeoggcover.html.

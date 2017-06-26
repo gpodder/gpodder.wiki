@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/ipod-touch.html.
+This page has moved to https://gpodder.github.io/docs/ipod-touch.html.

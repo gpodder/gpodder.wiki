@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/libmygpo-qt.html.
+This page has moved to https://gpodder.github.io/docs/libmygpo-qt.html.

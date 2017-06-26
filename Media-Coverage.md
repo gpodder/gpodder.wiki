@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/media-coverage.html.
+This page has moved to https://gpodder.github.io/docs/media-coverage.html.

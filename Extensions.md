@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/extensions.html.
+This page has moved to https://gpodder.github.io/docs/extensions.html.

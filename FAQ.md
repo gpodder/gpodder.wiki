@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/faq.html.
+This page has moved to https://gpodder.github.io/docs/faq.html.

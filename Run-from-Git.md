@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/run-from-git.html.
+This page has moved to https://gpodder.github.io/docs/run-from-git.html.

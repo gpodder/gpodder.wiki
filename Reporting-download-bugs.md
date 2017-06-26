@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/reporting-download-bugs.html.
+This page has moved to https://gpodder.github.io/docs/reporting-download-bugs.html.

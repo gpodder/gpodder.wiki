@@ -1,1 +1,1 @@
-This page has moved to http://gpodder.org/docs/macos.html.
+This page has moved to https://gpodder.github.io/docs/macos.html.
